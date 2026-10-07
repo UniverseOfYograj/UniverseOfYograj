@@ -6,7 +6,15 @@
   <img src="./assets/jarvis.svg" width="100%" alt="YOGRAJ.EXE HUD"/>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=800&color=00E7FF&center=true&vCenter=true&width=800&lines=Backend+Engineer;Java+%7C+Spring+Boot;System+Design+Learner;Building+Scalable+Systems"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=800&color=00E7FF&center=true&vCenter=true&width=800&lines=Software+Engineer+%40+TCS;Java+%7C+Spring+Boot;Backend+Engineering;System+Design+Learner;Building+Scalable+Systems"/>
+
+<br><br>
+
+<a href="https://yograj-tripathi.pages.dev">
+  <img src="https://img.shields.io/badge/🌐%20LIVE%20PORTFOLIO-yograj--tripathi.pages.dev-00E7FF?style=for-the-badge&labelColor=0D1117"/>
+</a>
+
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=UniverseOfYograj&style=for-the-badge&color=00E7FF"/>
 
@@ -35,19 +43,28 @@ STATUS: ONLINE
 ```yaml
 Name: Yograj Tripathi
 
-Role: Backend Engineer
+Role: Software Engineer @ TCS
+
+Focus:
+  - Backend Development
+  - Java & Spring Boot
+  - REST APIs
+  - Database Systems
+  - Scalable Backend Architecture
 
 Stack:
   - Java
   - Spring Boot
   - Redis
   - MySQL
+  - PostgreSQL
   - React
 
 Currently Learning:
   - Kafka
   - Microservices
   - System Design
+  - Distributed Systems
 ```
 
 ---
@@ -64,12 +81,34 @@ Currently Learning:
 
 # 🚀 FEATURED PROJECTS
 
-| Project | Tech |
-|---------|------|
-| 🚆 Railway Booking System | Spring Boot + JWT + Redis |
-| 🌱 Smart Crop Predictor | React + Node.js |
-| 📚 Spring Boot Learning | Java + Spring Boot |
-| 🧠 Striver DSA Sheet | C++ |
+| Project | Technology |
+|---------|------------|
+| 🚆 Railway Booking System | Java + Spring Boot + JWT + Redis |
+| 🛒 FreshMart — Online Grocery App | Java + JSP + Servlets + JDBC + MySQL |
+| 🌱 Smart Crop Predictor | React + Node.js + Express + AI |
+| 📚 Spring Boot Learning | Java + Spring + Spring Boot + JDBC |
+
+---
+
+# 🌐 MY PORTFOLIO
+
+<div align="center">
+
+<a href="https://yograj-tripathi.pages.dev">
+
+<img src="https://img.shields.io/badge/🚀%20VISIT%20MY%20PORTFOLIO-00E7FF?style=for-the-badge&labelColor=0D1117"/>
+
+</a>
+
+<br><br>
+
+**Explore my projects, technical skills, experience and developer journey.**
+
+<br>
+
+🔗 **https://yograj-tripathi.pages.dev**
+
+</div>
 
 ---
 
@@ -95,34 +134,19 @@ Currently Learning:
 
 ---
 
-# 📈 ACTIVITY GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=UniverseOfYograj&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🏆 ACHIEVEMENTS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=UniverseOfYograj&theme=tokyonight&no-frame=true&row=1&column=6"/>
-
-</div>
-
----
-
 # 🎯 CURRENT MISSION
 
+- [x] Core Java
+- [x] Spring Framework
 - [x] Spring Boot
 - [x] REST APIs
 - [x] DSA
+- [x] MySQL / PostgreSQL
 - [ ] Redis Mastery
 - [ ] Kafka
 - [ ] Microservices
+- [ ] System Design
+- [ ] Distributed Systems
 - [ ] Product-Based Company
 
 ---
@@ -135,8 +159,12 @@ Currently Learning:
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/yograj-tripathi-554471255/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://yograj-tripathi.pages.dev">
+<img src="https://img.shields.io/badge/Portfolio-00E7FF?style=for-the-badge&logo=google-chrome&logoColor=black"/>
 </a>
 
 </div>
